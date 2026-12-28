@@ -16,3 +16,8 @@ const (
 	// Canceled — receipt was not registered, you need to create it independently.
 	Canceled Status = "canceled"
 )
+
+// String returns the payment status as represented by the API.
+func (s Status) String() string {
+	return string(s)
+}
